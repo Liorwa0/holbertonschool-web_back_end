@@ -32,15 +32,12 @@ class Server:
             }
         return self.__indexed_dataset
 
-    def get_hyper_index(self, index: int = None,
-                        page_size: int = 10) -> Dict:
+    def get_hyper_index(self, index: int = None, page_size: int = 10) -> Dict:
         """Return a page using stable indexes and skip deleted rows."""
         dataset = self.indexed_dataset()
-        if index is None:
-            index = 0
         limit = len(self.dataset())
-        assert type(index) is int and 0 <= index < limit
-        assert type(page_size) is int and page_size > 0
+        assert isinstance(index, int) and 0 <= index < limit
+        assert isinstance(page_size, int) and page_size > 0
 
         data = []
         current = index
