@@ -1,0 +1,2 @@
+// Find documents with the matching school name
+db.school.find({name: "Holberton school"})
