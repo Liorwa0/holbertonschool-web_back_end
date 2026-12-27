@@ -17,6 +17,8 @@ This project uses MongoDB 4.4 and PyMongo 4.8 to practice working with document 
 - `10-update_topics.py`: Update school topics.
 - `11-schools_by_topic.py`: Find schools by topic.
 - `12-log_stats.py`: Display Nginx log statistics.
+- `101-students.py`: Rank students by average score.
+- `102-log_stats.py`: Display log statistics and the ten most frequent IPs.
 
 ## Usage
 
